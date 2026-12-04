@@ -61,6 +61,8 @@ An arranged test is a situation deliberately shaped to give the Actor an occasio
 
 The author says arranged tests are usually hard to recognize at the time and that recognition can develop with experience. An Actor may learn to recognize what a familiar kind of situation calls for. Knowing how that situation came about is a further question. If someone is being treated cruelly, there is already a reason to consider helping. The Actor can act on that reason while leaving the encounter's origin open.
 
+Discernment attends to what a choice calls for. Constantly scanning for signs of a test can keep attention caught in the fear and watchfulness described in §7.
+
 ## 6. Compassion and breaking the cycle
 
 Light seeks compassion freely chosen. The author describes a form of Christlike love that takes shape when a person endures harm and chooses to break the cycle. The harm remains part of what happened and can shape which responses feel possible, easy, or deserved. Compassion under that pressure adds a different event to the history, one that can change what others inherit.
