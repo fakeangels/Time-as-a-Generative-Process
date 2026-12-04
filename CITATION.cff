@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you discuss or build on this work, please cite it as below."
+title: "Time as a Generative Process: Possibility, Agency, and the Growth of Actuality"
+authors:
+  - family-names: Manzer
+    given-names: Joshua
+version: "v8"
+date-released: 2026-12-04
+license: CC-BY-NC-ND-4.0
+repository-code: "https://github.com/333stack/Time-as-a-Generative-Process"
+url: "https://github.com/333stack/Time-as-a-Generative-Process"
+keywords:
+  - metaphysics
+  - philosophy of time
+  - free will
+  - philosophy of religion
+  - process philosophy
+  - generative moral value
+preferred-citation:
+  type: unpublished
+  title: "Time as a Generative Process: Possibility, Agency, and the Growth of Actuality"
+  authors:
+    - family-names: Manzer
+      given-names: Joshua
+  year: 2026
+  notes: "Working draft, v8"
+  url: "https://github.com/333stack/Time-as-a-Generative-Process"
