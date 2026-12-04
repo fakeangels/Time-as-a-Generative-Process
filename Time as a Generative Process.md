@@ -87,7 +87,12 @@ The working protocol proposes a fixed codebook, thoughts recorded before candida
 
 The model brings together a fixed past, an open space of potentials, and Actors whose choices can differ from what Light wills. A response carries the effects of earlier events into a new situation. It can also change the pattern that others inherit. That is where the account of time meets the account of love. Harm remains part of the history, and a person can choose what they carry forward from it.
 
-The central questions remain how potentials get their weights, where more than one response is genuinely possible, whether Light shares what I AM undergoes, and what evidence could distinguish the proposed influence of I AM from ordinary events.
+Four questions remain open:
+
+1. **What gives potentials their weights?** What determines the likelihood of a scene, an Actor's response within it, and the consequences that follow?
+2. **Where is the future genuinely open?** Can the same history, scene, and laws permit more than one response?
+3. **Does Light share what I AM undergoes?** The model identifies Light as the source of the capacity to feel. Does Light also feel what I AM feels?
+4. **What evidence could distinguish I AM's influence from ordinary events?** What would the model predict in advance that ordinary dynamics would give us less reason to expect?
 
 ## References and parallels
 
