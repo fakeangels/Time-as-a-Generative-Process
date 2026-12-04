@@ -4,6 +4,7 @@ title: "Time as a Generative Process: Possibility, Agency, and the Growth of Act
 authors:
   - family-names: Manzer
     given-names: Joshua
+    orcid: "https://orcid.org/0009-0005-0979-4876"
 version: "v8"
 date-released: 2026-12-04
 license: CC-BY-NC-ND-4.0
@@ -22,6 +23,7 @@ preferred-citation:
   authors:
     - family-names: Manzer
       given-names: Joshua
+      orcid: "https://orcid.org/0009-0005-0979-4876"
   year: 2026
   notes: "Working draft, v8"
   url: "https://github.com/333stack/Time-as-a-Generative-Process"
