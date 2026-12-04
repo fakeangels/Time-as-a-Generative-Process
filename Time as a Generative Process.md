@@ -1,5 +1,7 @@
 # Time as a Generative Process
 
+### Possibility, Agency, and the Growth of Actuality
+
 _Working draft, v5_
 
 ## 1. What happens changes what can happen next
