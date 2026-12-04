@@ -23,6 +23,9 @@ The claims about what Light or I AM would, can, or cannot do come from the autho
 
 **Within the model.** Each event becomes part of the context for what follows. The author calls the point at which a potential becomes an event "the bleeding edge of the present." The current proposal is that Light wills experience with genuinely open outcomes, including choices whose results are still unsettled before the Actor responds. That is the model's reason for a growing actuality. A finished history could contain experiences in sequence. The stronger proposal is that some experiences involve bringing about an outcome that was still open.
 
+<p align="center"><img src="images/potentials.svg" width="460" alt="A fixed line of past events leads to the present, which branches into dashed lines of potential futures"></p>
+<p align="center"><em>Figure 1. The actual past is fixed; from the present, potential continuations branch.</em></p>
+
 ## 3. Light, I AM, and the Actor
 
 **Starting premise.** The author states the relationship this way:
@@ -32,11 +35,17 @@ The claims about what Light or I AM would, can, or cannot do come from the autho
 
 The relationship is directional. Light encompasses I AM, and I AM encompasses the Actor. The Actor has a perspective of their own within I AM, and I AM participates in a reality that exceeds it. The formula expresses participation. Precisely what makes participation possible remains open.
 
+<p align="center"><img src="images/framework.svg" width="420" alt="Nested boxes: Light (fundamental conscious reality) encompasses I AM / Life (experiential participation), which encompasses the Actor (individual perspective)"></p>
+<p align="center"><em>Figure 2. Light encompasses I AM, and I AM encompasses the Actor.</em></p>
+
 **Current understanding.** Light is conscious reality itself. It wills that experience occur and wants Actors to follow it, as a shepherd wants the flock to follow. The author describes Light as loving, compassionate, and forgiving. These are understood as steady traits rather than changing passions.
 
 I AM, also called Life, lives through events as they occur and can respond with emotion. I AM fulfills Light's will and grants Actors agency. In the author's account of a message, Light determines whether it is to be delivered, and I AM determines its form, timing, and intensity. I AM learns how Actors respond.
 
 The Actor is the person who experiences a situation from within and chooses how to respond. Everyone occupies this position. The author understands "everyone is Jesus" as expressing that shared role. The capacity to choose can be given while its exercise belongs to the person who chooses.
+
+<p align="center"><img src="images/structure.svg" width="420" alt="Flow: Light determines whether a message is delivered; Life / I AM shapes the encountered situation; the person responds, and the response becomes actual history, which conditions future possibilities"></p>
+<p align="center"><em>Figure 3. Light determines whether; I AM shapes the situation; the person's response becomes actual history, which conditions what can happen next.</em></p>
 
 ### Holding and living feeling
 
