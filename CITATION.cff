@@ -6,6 +6,7 @@ authors:
     given-names: Joshua
     orcid: "https://orcid.org/0009-0005-0979-4876"
 version: "v8"
+doi: "10.5281/zenodo.24816621"
 date-released: 2026-12-04
 license: CC-BY-NC-ND-4.0
 repository-code: "https://github.com/333stack/Time-as-a-Generative-Process"
@@ -18,12 +19,13 @@ keywords:
   - process philosophy
   - generative moral value
 preferred-citation:
-  type: unpublished
+  type: article
   title: "Time as a Generative Process: Possibility, Agency, and the Growth of Actuality"
   authors:
     - family-names: Manzer
       given-names: Joshua
       orcid: "https://orcid.org/0009-0005-0979-4876"
   year: 2026
+  doi: "10.5281/zenodo.24816621"
   notes: "Working draft, v8"
   url: "https://github.com/333stack/Time-as-a-Generative-Process"
