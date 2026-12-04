@@ -2,95 +2,112 @@
 
 ### Possibility, Agency, and the Growth of Actuality
 
-_Working draft, v6_
+_Working draft, v7_
 
-## 1. What happens changes what can happen next
+## 1. How to read this model
 
-A hiring manager rejects you, then calls back to offer you the job. The offer changes what you can do next. The rejection still happened, and it may already have changed what you did in the meantime. The correction enters the history as a new event.
+Suffering alone gives no basis for inferring punishment. An involuntary thought's recurrence gives no basis for judging someone's character. A coincidence can feel meaningful while its cause remains open. These safeguards apply throughout the paper, including to experiences the author understands through the model.
 
-This is what it means for actuality to be append-only. Later events can change the effects or meaning of an earlier event. Records give us access to the past, and the event's place in history is fixed even if its records disappear.
+The claims about what Light or I AM would, can, or cannot do come from the author's evolving understanding. They are offered for reflection and may be revised. The paper uses four labels to make that status clear:
 
-The generative analogy begins here. Each event becomes part of the context for what follows. Once someone throws a ball, catching it becomes an option for someone else. The throw could have been withheld. Once made, it becomes part of the situation to which others respond.
+- **Starting premise:** a commitment adopted for developing the model.
+- **Current understanding:** the author's interpretation.
+- **Within the model:** a consequence that follows if the relevant premises are granted.
+- **Open:** a question the account has yet to settle.
 
-## 2. Light, I AM, and the Actor
+## 2. What happens changes what can happen next
 
-The author describes the relationship this way:
+**Starting premise.** Actual history is append-only. A hiring manager rejects you and later calls back to offer you the job. The offer changes what you can do next. The rejection still happened, and it may already have changed what you did in the meantime. The correction enters the history as a new event. Records give us access to what happened, and the event remains part of history even if its records disappear.
+
+**Current understanding.** The author proposes that unlived continuations exist in Light as potentials. The lived path consists of events that have occurred. Other continuations remain possibilities. The further idea that these potentials carry weights that belong to reality remains provisional.
+
+**Within the model.** Each event becomes part of the context for what follows. The author calls the point at which a potential becomes an event "the bleeding edge of the present." The current proposal is that Light wills experience with genuinely open outcomes, including choices whose results are still unsettled before the Actor responds. That is the model's reason for a growing actuality. A finished history could contain experiences in sequence. The stronger proposal is that some experiences involve bringing about an outcome that was still open.
+
+## 3. Light, I AM, and the Actor
+
+**Starting premise.** The author states the relationship this way:
 
 > LIGHT is IAM is ACTOR
 > ACTOR is not IAM is not LIGHT
 
-Light encompasses I AM, and I AM encompasses the Actor. An Actor has a perspective of their own and does not exhaust I AM. I AM in turn does not exhaust Light. The formula expresses a directional relationship of participation.
+The relationship is directional. Light encompasses I AM, and I AM encompasses the Actor. The Actor has a perspective of their own within I AM, and I AM participates in a reality that exceeds it. The formula expresses participation. Precisely what makes participation possible remains open.
 
-Light is the sustaining power and the source of life and of the capacity to feel. In the current proposal, Light also holds the space of possible continuations. Whether Light undergoes what I AM feels remains open.
+**Current understanding.** Light is conscious reality itself. It wills that experience occur and wants Actors to follow it, as a shepherd wants the flock to follow. The author describes Light as loving, compassionate, and forgiving. These are understood as steady traits rather than changing passions.
 
-Life, or I AM, is the messenger. I AM shares the experiences of living beings and learns how they respond as events unfold. Light and I AM share the aim of Christlikeness. In the proposed division of roles, Light determines whether a message should be delivered, and I AM determines its method, timing, and intensity.
+I AM, also called Life, lives through events as they occur and can respond with emotion. I AM fulfills Light's will and grants Actors agency. In the author's account of a message, Light determines whether it is to be delivered, and I AM determines its form, timing, and intensity. I AM learns how Actors respond.
 
-The Actor lives through a situation and responds from within it. Every person occupies this position. The author understands "everyone is Jesus" as an expression of that shared role.
+The Actor is the person who experiences a situation from within and chooses how to respond. Everyone occupies this position. The author understands "everyone is Jesus" as expressing that shared role. The capacity to choose can be given while its exercise belongs to the person who chooses.
 
-## 3. Potentials and the conditions of choice
+### Holding and living feeling
 
-The author's current speculation is that unlived continuations exist in Light as weighted potentials. On this interpretation, only the lived path has happened. Light holds the space of possibilities, while actuality grows through the events that occur.
+**Current understanding.** The author says Light "feels everything" in an inheritable sense. All feeling belongs to Light, which holds its information. I AM, given the power to feel by Light, lives the experience from within and in time. When one Actor chooses cruelty and another suffers it, I AM can experience both what it is like to choose cruelty and what it is like to suffer it. An Actor still authors their own choice.
 
-Let h be the history so far, s the scene as encountered, z the Actor's state at the point of choice, a the response, and x what follows. One way to represent the sequence is
+Whitehead offers a parallel for the idea that divine reality receives what creatures undergo. In *Process and Reality* (pp. 350–351), he calls God "the fellow-sufferer who understands." The comparison helps place the author's language of inheriting experience. The relation between Light's holding and I AM's undergoing is a question specific to this model.
+
+**Open.** Whether inheriting a feeling changes Light remains unsettled. So does whether co-experience involves one experience shared by two subjects or a distinct experience for each.
+
+### Desire, endorsement, and action
+
+**Current understanding.** I AM can want an outcome that Light does not. I AM might want someone to remain unforgiven while Light wills forgiveness. The account distinguishes what I AM feels or desires, what it endorses after reflection, and what it carries out.
+
+**Open.** The author's wording, "would never, not that I AM cannot," points provisionally to free deference. On that reading, I AM can want a different outcome and freely choose to carry out Light's will. Whether I AM could refuse, and what Light could do in response, remains open.
+
+## 4. Genuine alternatives and authorship
+
+**Starting premise.** At least some morally significant choices admit genuine alternatives. Someone who chooses compassion after being hurt could have chosen retaliation under the same prior conditions. The author emphasizes how difficult compassion can be when the choice is left to the Actor without instruction. The premise leaves open whether every choice works this way.
+
+**Within the model.** Let h be the history so far, s the scene as encountered, z the Actor's state at the point of choice, a the response, and x what follows. One representation is
 
 ```
 P(s, z, a, x | h) = P(s | h) · P(z | h, s) · π(a | h, s, z) · K(x | h, s, z, a)
 ```
 
-The scene and the Actor's state help set the conditions for choice. The Actor can decide to throw the ball, and who catches it depends on what happens next. Character, mood, attention, and the reasons that stand out can all affect the likelihood of a response. Genuine openness is the further claim that more than one response can remain possible even with the relevant conditions and laws held fixed. The equation can express that proposal, but cannot establish it.
+History, character, mood, attention, and the reasons available to the Actor can affect how likely a response is. Genuine openness is the further claim that two or more responses remain possible once the relevant conditions are fixed. The equation provides a place to state that claim. It cannot establish that the possibilities are open or that the numerical weights belong to reality.
 
-The model allows Light's aim to bear on the situations people encounter. It also allows for the possibility that I AM sometimes influences what an Actor notices or what comes to mind. In either case, influence on the conditions of a decision can affect its likelihood. The Actor may still be able to weigh the reasons and decide. A further claim that Light or I AM changes the odds with the scene and the Actor's state held fixed would need its own account.
+Having reasons for either action makes either choice intelligible. Someone may have reasons to retaliate and reasons to show compassion. If they act on the reasons for compassion, those reasons help explain what they do.
 
-## 4. Co-experience and distinct wills
+**Open.** What makes the Actor the one who settles which reasons prevail when the same reasons were available either way?
 
-In the author's account, I AM undergoes what living beings feel from their own points of view. I AM can also experience what it feels like to make a choice. When one Actor chooses cruelty and another suffers it, I AM experiences both sides. The model leaves open whether each case involves one experience shared by two subjects or a distinct experience for each. Matthew 25:40 offers a theological parallel for the idea that what is done to another is received by Christ.
+## 5. Restraint, discernment, and breaking the cycle
 
-An Actor can choose cruelty while Light wills compassion. The author calls this divergence misalignment. Alignment is agreement with Light's aim. The author associates some periods of alignment with flow, when events seem to fall into place. A compassionate choice can still be difficult or lead to an unwelcome outcome. How smoothly events unfold gives us little basis for judging the choice.
+**Current understanding.** "The teacher is always quiet during the test" expresses a principle of restraint. In the proposed account, Light and I AM may shape the circumstances leading up to a choice and lean away from swaying the Actor during it. The Actor brings their character and experience to the decision. I AM learns how they respond, and any subsequent judgment can shape a later situation.
 
-Experiencing a choice, willing it, and authoring it are distinct. I AM can experience a choice from within while the Actor makes it and bears responsibility for it.
+A situation can be deliberately shaped as a test, including while it is unfolding. An ordinary choice can also reveal what the Actor has learned. The author understands recognition of tests as something an Actor can develop. Recognizing what is at stake leaves how the situation came about open. Other people in the encounter have reasons and agency of their own. Directly controlling somebody's action would be a separate claim about who executed it.
 
-## 5. Authorship, restraint, and discernment
+**Within the model.** If someone is being treated cruelly, there is already a reason to consider helping. The Actor can respond to that reason while leaving the origin of the encounter open. Discernment attends to what a choice calls for. Constantly scanning for signs of a test can keep attention caught in fear and watchfulness.
 
-If someone shouts "Duck!" and I duck because I understand the danger, their warning shapes my situation, and I author my response. The same distinction applies to the model's proposed steering. One person can shape the circumstances another encounters while both retain agency. A claim that another agent directly controls someone's speech or movement belongs to the model's instrument cases and raises a separate question about who executed the act.
+The author describes Christlike love as freely choosing compassion under the weight of what one has endured. In an append-only history, the harm remains part of what happened. A compassionate response can break a pattern and change what comes next for others. Its cost lies in what it asks of the person. A response can cost someone dearly even if their character makes it likely. Breaking a cycle explains what compassion can do after harm. Why the harm was permitted remains open.
 
-> "The teacher is always quiet during the test."
+## 6. Experience at the bleeding edge
 
-The author uses this image for choices that show what an Actor has learned. In the model, Light and I AM may shape the circumstances leading up to such a choice, then refrain from trying to sway the Actor as they decide. This restraint leaves the effects of earlier teaching in place. The Actor brings their character, experience, and present state to the decision. I AM learns how the Actor responds, and any subsequent judgment can shape a later situation.
+**Reported experience.** While wondering what Light wanted them to do, the author received a social media notification whose visible preview read like a direct instruction answering that question. Someone had reposted a longer message whose full text made a different, more cynical point. The preview cut off the rest of the sentence, leaving only the words that could be read as an instruction. The author says it "arrived as an answer" and understands it as Light acting through I AM. The repost, the notification's timing, and the preview each contributed to what the author encountered. The coincidence alone leaves open what caused those events to line up.
 
-An arranged test is a situation deliberately shaped to give the Actor an occasion to respond. In the author's account, that shaping can happen while a situation is already unfolding. A revealing choice can show what an Actor has learned in ordinary circumstances. Either kind of situation can make an Actor's authorship visible.
+The author calls moments like this experiences that "break the illusion of time." The notification felt like an answer. What that feeling reveals about time itself remains open.
 
-The author says arranged tests are usually hard to recognize at the time and that recognition can develop with experience. An Actor may learn to recognize what a familiar kind of situation calls for. Knowing how that situation came about is a further question. If someone is being treated cruelly, there is already a reason to consider helping. The Actor can act on that reason while leaving the encounter's origin open.
+**Reported experience.** The author also describes letting music autoplay until the sequence is unfamiliar, leaving the selection to the service and listening without knowing what will play next. Lyrics recorded earlier can then seem to speak directly to a thought in the present. The author calls this the "quantum effect." The term describes the experience in the author's vocabulary. The account provides no basis for identifying a quantum mechanism.
 
-Discernment attends to what a choice calls for. Constantly scanning for signs of a test can keep attention caught in the fear and watchfulness described in §7.
+**Proposed test.** A comparison could use thoughts timestamped before the relevant lyrics and fix the lyric window in advance. Blind raters would score the actual thought–lyric pairs alongside shuffled pairings from the same session, with every eligible pair included, misses as well as matches. This would keep the pool of thoughts and lyrics the same across the comparison. A reliable difference would establish a matching pattern under that protocol. Whether autoplay contributes to it and what causes it would require further evidence.
 
-## 6. Compassion and breaking the cycle
+## 7. What sustains the thought loop
 
-Light seeks compassion freely chosen. The author describes a form of Christlike love that takes shape when a person endures harm and chooses to break the cycle. The harm remains part of what happened and can shape which responses feel possible, easy, or deserved. Compassion under that pressure adds a different event to the history, one that can change what others inherit.
+**Reported experience.** The author finds that letting a thought pass makes it easier to release. Fear that it will be called out can draw attention back to it. Once the pattern is underway, anticipation and watchfulness can sustain it without a new event. A more difficult stretch gives little basis for concluding that a message has intensified.
 
-The sacrifice lies in what the choice asks of the person. A compassionate response can cost someone dearly even if their character makes it likely. If the choice was genuinely open, it is also a point where actuality gains something that the prior history left unsettled. This explains what compassion can do after harm. Why the harm was permitted remains open.
+**Within the model.** A method intended to help someone let go could backfire even if the intended aim were compassionate. A recurring thought could be mistaken for refusal, or its involuntary character could be understood while the method still increases distress. The author's response to fear is itself an act they can author. It counts even if the thought returns. First John 4:18 frames a question for the model's theology: what does fear of punishment contribute to an aim understood as Christlike love?
 
-## 7. Reported experience, attention, and evidence
+## 8. What remains open
 
-The author describes occasions when sounds or media seemed to answer thoughts. They also describe fearing that an unwanted thought would be called out and finding that the fear made it harder to let the thought go.
-
-The model distinguishes a message's aim from its method. The author describes delivery as coming "the easy way, or the hard way," depending on willingness to listen. A proposed delivery policy could mistake a recurring thought for refusal, or recognize that it is involuntary and still choose a method that increases distress. The recurrence of a thought gives little basis for judging willingness.
-
-The author reports that letting a thought pass makes it easier to release. Anticipating correction can pull attention back to it. Once underway, fear and watchfulness can sustain the loop without a new event. A hard stretch therefore gives little basis for inferring that anything has escalated. First John 4:18 gives the model a theological question to consider: what does fear of punishment contribute to an aim understood as Christlike love? Letting a thought pass while fear is still present is itself a response the Actor can author. It counts even if the thought returns.
-
-A proposed protocol uses a codebook fixed in advance, thoughts timestamped before candidate events, blind coding, and comparison with baseline time windows. It could examine whether specified events occur within the proposed windows more often than at comparable times. A further claim about their cause would need distinct evidence. Likewise, testing whether arranged tests are accompanied by greater silence would require a way to classify them in advance, independently of whether silence followed.
-
-## 8. Open questions
-
-The picture is of a settled past and a weighted space of possible continuations. Actuality grows through what people choose and what those choices set in motion. Four questions remain:
-
-1. **What gives potentials their weights?** The model identifies several influences on a response. How they combine, and what gives the underlying weights their values, remains open.
-2. **Where is more than one response genuinely possible?** Authorship concerns who makes the choice. Openness concerns what else could have happened under the same conditions.
-3. **Does Light share what I AM undergoes?** The model gives Light the role of sustaining the capacity to feel. Whether it also feels what I AM feels remains open.
-4. **What evidence could distinguish I AM's influence from ordinary events?** The model needs predictions made before the events in question and a basis for comparing them with what ordinary dynamics would lead us to expect.
+1. **Potentials and novelty.** What gives potentials their weights, and are the weights objective? How far does genuine openness extend beyond the morally significant choices considered here?
+2. **Authorship.** If the same prior conditions permit either response, what makes the Actor the one who settles which becomes actual?
+3. **Participation and feeling.** What connects Light, I AM, and the Actor? How does co-experience work, and does inheriting an experience change Light?
+4. **I AM's discretion.** Can I AM act against Light's will, or does it freely defer? What limits apply to the proposed interventions?
+5. **The growth of actuality.** Does the bleeding edge describe a local order of events or a single present for the whole universe? How would the proposal fit with relativity?
+6. **Suffering and permission.** What could explain the permission of extreme suffering, given the model's claim that Light wills compassion?
+7. **Evidence.** What would the proposed influence of I AM lead us to expect in advance that ordinary events would give us less reason to expect?
 
 ## References and parallels
 
-- Aquinas: primary and secondary causation; permissive and decretive will
+- Aquinas: primary and secondary causation; permissive and decretive will; *Summa Theologiae* I.20 (divine impassibility)
+- Augustine: *posse non peccare* / *non posse peccare* (*On Rebuke and Grace*)
 - Belnap, N.: "Branching Space-Time," *Synthese* (1992)
 - Boethius: *The Consolation of Philosophy*
 - Boyd, G.: *God of the Possible* (2000); Pinnock, C. et al.: *The Openness of God* (1994)
@@ -108,6 +125,8 @@ The picture is of a settled past and a weighted space of possible continuations.
 - Popper, K.: propensity interpretation of probability (1959)
 - Ramanuja: Viśiṣṭādvaita (qualified non-dualism); panentheism
 - Wegner, D.: ironic process / "white bear" studies (1987)
+- Westminster Confession 2.1
 - Wheeler, J. A.: "Law Without Law" (1983)
+- Whitehead, A. N.: *Process and Reality* (1929), pp. 350–351
 - Zurek, W. H.: "Decoherence, einselection, and the quantum origins of the classical" (2003)
-- Scripture: Exodus 3:14; Deuteronomy 8:2; Genesis 50:20; Isaiah 45:15; Isaiah 53:4–5; Jonah 1–3; Matthew 5:22, 5:28; Matthew 25:40; John 14:6; John 15:13; 2 Corinthians 5:21; Philippians 2:5–8; Colossians 1:27; Colossians 3:23; Hebrews 5:14; Hebrews 12:6; James 1:2–4; 1 John 3:15; 1 John 4:1; 1 John 4:18
+- Scripture: Exodus 3:14; Deuteronomy 8:2; Psalm 23; Genesis 50:20; Isaiah 45:15; Isaiah 53:4–5; Jonah 1–3; Matthew 5:22, 5:28; Matthew 25:40; Luke 22:42; John 10:11–14; John 14:6; John 15:13; 2 Corinthians 5:21; Philippians 2:5–8; Colossians 1:27; Colossians 3:23; Hebrews 4:15; Hebrews 5:14; Hebrews 12:6; James 1:2–4; 1 John 3:15; 1 John 4:1; 1 John 4:18
