@@ -9,8 +9,8 @@ version: "v8"
 doi: "10.5281/zenodo.24816621"
 date-released: 2026-12-04
 license: CC-BY-NC-ND-4.0
-repository-code: "https://github.com/333stack/Time-as-a-Generative-Process"
-url: "https://github.com/333stack/Time-as-a-Generative-Process"
+repository-code: "https://github.com/fakeangels/Time-as-a-Generative-Process"
+url: "https://github.com/fakeangels/Time-as-a-Generative-Process"
 keywords:
   - metaphysics
   - philosophy of time
@@ -28,4 +28,4 @@ preferred-citation:
   year: 2026
   doi: "10.5281/zenodo.24816621"
   notes: "Working draft, v8"
-  url: "https://github.com/333stack/Time-as-a-Generative-Process"
+  url: "https://github.com/fakeangels/Time-as-a-Generative-Process"

@@ -6,7 +6,7 @@ _Working draft, v8_
 
 **Joshua Manzer** ([ORCID 0009-0005-0979-4876](https://orcid.org/0009-0005-0979-4876)) · © 2026 Joshua Manzer · Licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · DOI [10.5281/zenodo.24816621](https://doi.org/10.5281/zenodo.24816621)
 
-> **Authorship.** The framework and its core ideas originate with the author. AI tools assisted with philosophical criticism, research, organization, formalization, and editing. Readers discussing or building on this framework are asked to cite this manuscript. Version history: https://github.com/333stack/Time-as-a-Generative-Process
+> **Authorship.** The framework and its core ideas originate with the author. AI tools assisted with philosophical criticism, research, organization, formalization, and editing. Readers discussing or building on this framework are asked to cite this manuscript. Version history: https://github.com/fakeangels/Time-as-a-Generative-Process
 
 **Central question.** Can reality be complete in possibility while remaining incomplete in actuality, and does that incompleteness make possible a kind of conscious and moral participation that a completed reality cannot contain?
 
